@@ -1,20 +1,20 @@
 {
-  "name": "smsutil",
-  "package": "smsutil",
-  "version": "1.0.0",
-  "title": "مكتبة smsutil للغة APL",
-  "description": "مكتبة smsutil للغة APL. كلمات عربية للغة APL تلف حزمة smsutil.",
-  "entry": "smsutil_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "smsutil"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "smsutil"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-smsutil"
+ "name": "smsutil",
+ "package": "smsutil",
+ "version": "1.0.0",
+ "title": "مكتبة smsutil للغة APL",
+ "description": "ترميز الرسائل النصية وتقسيمها بأسماء عربية: الأجزاء والترميزات.",
+ "entry": "smsutil_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "smsutil"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "smsutil"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-smsutil"
 }
